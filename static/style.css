@@ -1,0 +1,14 @@
+nav {
+  display: flex;
+  margin-bottom: 10px;
+}
+nav u {
+  padding: 20px;
+}
+.links li{
+  text-decoration: none;
+} 
+.links a {
+  color: black;
+  padding: 10px;
+}
